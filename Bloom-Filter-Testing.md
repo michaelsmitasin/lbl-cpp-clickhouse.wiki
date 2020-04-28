@@ -11,6 +11,9 @@ Seeking a better alternative, we explore using various "data skipping indices" s
 Perform 4x queries while adjusting the index granularity, the bloom_filter's "probability of receiving a false positive response" is kept at default value of 0.025 (on scale of 0-1).
 
 orig_h OR resp_h = 192.0.2.8 		dense results
+
 orig_h = 192.0.2.8			sparse results
+
 orig_h OR resp_h = 192.0.2.69	sparse results
+
 resp_h = 192.0.2.69			sparse results
